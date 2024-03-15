@@ -1,6 +1,6 @@
 # UML Class Diagram
 
-This page provides documentation and insights into the UML Class Diagram for *MyProject*.
-
 ## Diagram Last Updated
  Date:  March 13, 2024
+
+The source file for the diagram can be found in the repository under /docs as: [UML.drawio]
